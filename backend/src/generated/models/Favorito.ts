@@ -222,6 +222,7 @@ export type FavoritoOrderByWithRelationInput = {
 
 export type FavoritoWhereUniqueInput = Prisma.AtLeast<{
   id?: number
+  usuarioId_recetaId?: Prisma.FavoritoUsuarioIdRecetaIdCompoundUniqueInput
   AND?: Prisma.FavoritoWhereInput | Prisma.FavoritoWhereInput[]
   OR?: Prisma.FavoritoWhereInput[]
   NOT?: Prisma.FavoritoWhereInput | Prisma.FavoritoWhereInput[]
@@ -229,7 +230,7 @@ export type FavoritoWhereUniqueInput = Prisma.AtLeast<{
   recetaId?: Prisma.IntFilter<"Favorito"> | number
   usuario?: Prisma.XOR<Prisma.UsuarioScalarRelationFilter, Prisma.UsuarioWhereInput>
   receta?: Prisma.XOR<Prisma.RecetaScalarRelationFilter, Prisma.RecetaWhereInput>
-}, "id">
+}, "id" | "usuarioId_recetaId">
 
 export type FavoritoOrderByWithAggregationInput = {
   id?: Prisma.SortOrder
@@ -297,6 +298,11 @@ export type FavoritoListRelationFilter = {
 
 export type FavoritoOrderByRelationAggregateInput = {
   _count?: Prisma.SortOrder
+}
+
+export type FavoritoUsuarioIdRecetaIdCompoundUniqueInput = {
+  usuarioId: number
+  recetaId: number
 }
 
 export type FavoritoCountOrderByAggregateInput = {

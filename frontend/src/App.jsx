@@ -6,6 +6,7 @@ import Login from './pages/Login';
 import Register from './pages/Register';
 import CrearReceta from './pages/CrearReceta';
 import DetalleReceta from './pages/DetalleReceta';
+import Favoritos from './pages/Favoritos';
 
 export default function App() {
   return (
@@ -20,6 +21,7 @@ export default function App() {
               <Route path="/register" element={<Register />} />
               <Route path="/crear" element={<CrearReceta />} />
               <Route path="/receta/:id" element={<DetalleReceta />} />
+              <Route path="/favoritos" element={<Favoritos />} />
             </Routes>
           </main>
         </div>
